@@ -1,59 +1,69 @@
+<h1 align="center">Hi, I'm Fatkhulla Keldiyarov 👋</h1>
+<h3 align="center">Software Engineer · AI/ML Infrastructure · Backend & DevOps · Mathematician</h3>
 
-<p align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/></p>
-<div id="header" align="center">
-  <div id="badges header">
-    <a href="https://www.linkedin.com/in/fatkhulla-keldiyarov">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://www.instagram.com/k_fathulla/">
-      <img src="https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-    </a>
-    <a href="https://t.me/k_fathulla">
-      <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
-    </a>
-  </div>
-</div>
 <p align="center">
-<!-- <a href="https://www.buymeacoffee.com/" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a> -->
+  <a href="https://www.linkedin.com/in/fatkhulla-keldiyarov"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://t.me/k_fathulla"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <img src="https://img.shields.io/badge/Tashkent,_Uzbekistan-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=kfathulla&style=flat-square&color=blue" alt=""></p>
-
-<h1 align="center">hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></h1>
-
-<p align="center"><img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"  /></p>
-
-### :woman_technologist: &nbsp;About Me :
-
-I am a Full Stack .Net Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Uzbekistan.
-
-- 🔭 I’m working as a Software Engineer and contributing to frontend and backend for building web applications.
-- 🌱 Exploring Technical Content Writing.
-- ⚡ In my free time I solve problems on Leetcode and Codeforces.
-- 📫 How to reach me: &nbsp; [![Linkedin Badge](https://img.shields.io/badge/-fatkhulla-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/fatkhulla-keldiyarov)
 
 ---
 
-### 🛠 &nbsp;Languages and Tools :
+### About me
 
+I'm a software engineer at **EDCOM** in Tashkent, building production systems where AI, backend engineering and infrastructure meet. My background is in pure mathematics, and it shapes how I work: precise models, clear abstractions, and systems that can be reasoned about.
+
+- 🤖 **AI/ML infrastructure:** RAG pipelines, LLM serving with vLLM, vector search, rerankers, and evaluation
+- 🧩 **Agentic AI:** Model Context Protocol (MCP) servers and tool-using assistants, in .NET and Python
+- ⚙️ **Backend:** .NET / C# with Clean Architecture, Python / FastAPI
+- 🚢 **DevOps:** Docker, Kubernetes, Harbor, GitLab CI/CD
+- 📐 **Mathematics:** real analysis, abstract algebra, topology, measure theory, differential geometry; currently researching pursuit-evasion games on lattices
+- 🎓 **Education:** B.Sc. Mathematics, National University of Uzbekistan · M.Sc. AI & ML (in progress), New Uzbekistan University
+
+### Tech stack
+
+**Languages**
 <p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="CSharp" alt="CSharp" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/dot-net/dot-net-plain-wordmark.svg" title=".Net" alt=".Net" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg" title="Vue" alt="Vue" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" title="MSSQL"  alt="MSSQL" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain-wordmark.svg" title="PostgreSQL"  alt="PostgreSQL" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman"  alt="Postman" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>&nbsp;
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,ts,js,postgres&theme=dark" alt="Languages"/>
+</p>
+
+**AI / ML**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+</p>
+
+**Backend, DevOps & tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,gitlab,linux,nginx,redis,git,vue&theme=dark" alt="DevOps"/>
+</p>
+
+### What I'm building
+
+| Project | What it is |
+|---|---|
+| **[ihsanprep.uz](https://ihsanprep.uz)** | Education platform (live) |
+| **[procards.uz](https://procards.uz)** | Product built and run independently (live) |
+| **Enterprise RAG stack** | Retrieval pipeline with Qdrant, embeddings, rerankers and self-hosted LLMs on vLLM |
+| **MCP servers in .NET** | Tooling that connects LLM agents to internal systems |
+
+### Currently
+
+- 🔬 Revising a research paper on the **Cops and Robber game on the infinite hexagonal lattice** for journal submission
+- 📚 Studying cryptography through the provable-security approach (Katz & Lindell)
+- 🎯 Preparing for a PhD in the **mathematics of AI / machine learning**
+
+### GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kfathulla&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
 
-### 🔥 &nbsp; My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=kfathulla&theme=dark&background=000000)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kfathulla&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+<p align="center"><i>Open to collaboration on AI infrastructure, agentic systems, and applied mathematics.</i></p>

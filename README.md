@@ -54,8 +54,6 @@ I'm a software engineer at **EDCOM** in Tashkent, building production systems wh
 
 ### Currently
 
-- 🔬 Revising a research paper on the **Cops and Robber game on the infinite hexagonal lattice** for journal submission
-- 📚 Studying cryptography through the provable-security approach (Katz & Lindell)
 - 🎯 Preparing for a PhD in the **mathematics of AI / machine learning**
 
 ### GitHub activity

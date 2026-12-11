@@ -17,7 +17,7 @@ I'm a software engineer at **EDCOM** in Tashkent, building production systems wh
 - 🧩 **Agentic AI:** Model Context Protocol (MCP) servers and tool-using assistants, in .NET and Python
 - ⚙️ **Backend:** .NET / C# with Clean Architecture, Python / FastAPI
 - 🚢 **DevOps:** Docker, Kubernetes, Harbor, GitLab CI/CD
-- 📐 **Mathematics:** real analysis, abstract algebra, topology, measure theory, differential geometry; currently researching pursuit-evasion games on lattices
+- 📐 **Mathematics:** real analysis, abstract algebra, topology, measure theory, differential geometry
 - 🎓 **Education:** B.Sc. Mathematics, National University of Uzbekistan · M.Sc. AI & ML (in progress), New Uzbekistan University
 
 ### Tech stack
